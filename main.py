@@ -1,5 +1,3 @@
-"""Track a planar object in a video using ORB features and a homography."""
-
 import argparse
 from pathlib import Path
 
